@@ -1,0 +1,11 @@
+# Creating a MCP server
+Create an mcp server with stdio transport
+
+## Prerequisites 
+pip install mcp
+> python 3.10
+
+## Structure
+- Create server instance with name and version string
+- Register tools, services and prompts before starting
+- SKD run() is blocking

@@ -1,0 +1,13 @@
+Todays goal is to create an mcp server that acts as a knowledge base for deep learning and machine learning with python. The contents of the pdf in Include shall be extracted in an mcp server so Claude can act as an expert when connected to the mcp.
+
+Structure:
+Keep it simple as a first approach with the current structure and an STDIO type
+
+Tasks:
+1. freeze the current venv to requirements.txt
+2. Read the pdf in input folder and come up with a plan for the mcp
+2.1 Which tools, services and prompts shall be registered
+2.2 Feedback any open questions
+3. Create the mcp server in server.py and tools.py 
+3.1 Feedback if more files are needed
+4. Update the read me to document the mcp usage
